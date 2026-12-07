@@ -1,0 +1,4 @@
+id,time,event,text,intent,confidence,language,rule,correct_intent
+3884d4fc16,2026-12-06 19:18:48,unsure,的,unknown,0.2,ch,,
+9c43c72d2c,2026-12-06 19:19:46,unsure,我的房子呢,property_search,0.16,ch,yes,
+9a85bb65df,2026-12-06 19:20:21,unsure,我的房子呢,unknown,0.16,ch,,
